@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KosMate
 
 Website pencarian dan perbandingan kos untuk mahasiswa (proyek DDP1). Dibangun dengan Python + Streamlit.
@@ -45,3 +46,6 @@ Akan dijelaskan setelah Tahap 3.
 
 ## Anggota
 Hasan (fondasi), Aflah (search/filter), Rainsa (fitur pembeda), Nanda (integrasi).
+=======
+# ddp1-lab-git
+>>>>>>> 3755da39a0f9d170ee223b4e7b08890c3a12059b
